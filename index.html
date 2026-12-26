@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Somanath Reddy</title>
+<meta name="description" content="Alamuru Somanath Reddy, final-year Computer Science student at NIT Calicut. A playable campus bus tracker, AI that shows its sources, and what doesn’t work yet.">
+<link rel="canonical" href="https://somanath-reddy-alamuru.github.io/">
+<meta property="og:title" content="Somanath Reddy">
+<meta property="og:description" content="I like building AI you can double-check. What I’ve built, what works, and what doesn’t yet.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://somanath-reddy-alamuru.github.io/">
+<meta property="og:image" content="https://somanath-reddy-alamuru.github.io/assets/preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<script>try{if(localStorage.getItem('theme')==='light')document.documentElement.dataset.theme='light'}catch{}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..600&family=Geist+Mono:wght@400&family=Newsreader:opsz,wght@6..72,400..500&display=swap">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Alamuru Somanath Reddy","url":"https://somanath-reddy-alamuru.github.io/","affiliation":"National Institute of Technology Calicut","sameAs":["https://github.com/somanath-reddy-alamuru","https://www.linkedin.com/in/alamuru-somanath-reddy-3585b0285/"]}
+</script>
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="nav">
+    <a class="me" href="#top" aria-label="Somanath Reddy, back to top"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M23 10c-2-3.500-12-4-12.500 1.300S22.500 15.500 22 21 11 25.300 8.700 21.500"/></svg><span>Somanath Reddy</span></a>
+    <nav aria-label="Main"><a href="#internship">Internship</a><a href="#work">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    <button id="theme" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.500"/><path class="half" d="M12 3.500a8.500 8.500 0 0 1 0 17z"/></svg></button>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="glow" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="wrap">
+    <div class="say">
+      <h1>Hi, I’m Somanath. <span>I like building AI you can double-check.</span></h1>
+      <p class="lead">I’m a final-year Computer Science student at NIT Calicut. I mostly work on search over documents, LLM apps and the backends around them. Last summer I helped build a live bus tracker for my campus. You can drive the bus below.</p>
+      <p class="acts"><a class="btn" href="https://github.com/somanath-reddy-alamuru"><svg class="gh" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.200 19.500c.5.1.7-.2.7-.5v-1.700c-2.800.6-3.400-1.300-3.400-1.300-.5-1.200-1.100-1.500-1.100-1.500-.9-.6.1-.6.1-.6 1 .1 1.500 1 1.500 1 .9 1.500 2.300 1.100 2.900.8.1-.6.3-1.100.6-1.300-2.200-.3-4.600-1.100-4.600-5 0-1.100.4-2 1-2.700-.1-.2-.4-1.300.1-2.600 0 0 .8-.3 2.700 1a9.400 9.400 0 0 1 5 0c1.900-1.300 2.700-1 2.700-1 .5 1.300.2 2.400.1 2.600.6.7 1 1.600 1 2.700 0 3.900-2.400 4.700-4.600 5 .4.3.7.9.7 1.900V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>See my GitHub</a><a class="btn ghost" href="https://www.linkedin.com/in/alamuru-somanath-reddy-3585b0285/">LinkedIn</a><a class="btn ghost" href="assets/Alamuru_Somanath_Reddy_Resume.pdf" download>Résumé</a></p>
+      <form id="ask" class="ask">
+        <label for="q">Skip the scrolling, just ask</label>
+        <div class="box"><input id="q" name="q" autocomplete="off" enterkeyhint="search" placeholder="Try: do you know Spring Boot?"><button type="submit" aria-label="Ask"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button></div>
+        <div id="answer" aria-live="polite" hidden></div>
+        <div id="hints" class="hints"></div>
+        <p class="fine">A small keyword search that runs in your browser. There’s no AI model behind it, so it can’t make things up.</p>
+      </form>
+    </div>
+    <figure class="photo" data-stars="orbit">
+      <div class="ring"><div class="portrait"><img src="assets/somanath.webp" width="912" height="1026" alt="Somanath in a navy blazer and white shirt"></div></div>
+      <figcaption><b>Alamuru Somanath Reddy</b>Graduating in 2027, looking for a first role in applied AI</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="internship" class="wrap sec">
+  <div class="open">
+    <div>
+      <p class="meta">Research intern, NIT Calicut, June to July 2026 <a class="cite" data-s="8" href="#">8</a></p>
+      <h2>Where’s the bus?</h2>
+      <p class="big">Every NIT Calicut student has asked it. For two months I worked with a team, guided by faculty, on BusSync: an app that shows the campus buses on a live map and tells you when yours is close.</p>
+    </div>
+    <i class="stars" data-stars="bus" aria-hidden="true"></i>
+  </div>
+
+  <div class="sim" id="sim">
+    <div class="map">
+      <canvas id="campus" role="img" aria-label="Night map of the campus bus route in 3D, with a bus you can drag along the road"></canvas>
+      <p class="tip">Drag the bus, or tap a stop to make it yours</p>
+      <div class="drive"><button id="play" type="button">Pause</button><input id="drive" type="range" min="0" max="100" step="1" value="0" aria-label="Drive the bus along its route"></div>
+    </div>
+    <div class="side">
+      <div><p id="froml">The bus starts at</p><div class="seg" id="from" role="group" aria-labelledby="froml"><button type="button" data-r="R1" aria-pressed="true">MBH2</button><button type="button" data-r="R2" aria-pressed="false">SOMS</button></div></div>
+      <div><label for="stop">You’re waiting at</label><select id="stop"></select></div>
+      <div><p id="warnl">Tell me when it’s this close</p><div class="seg" id="warn" role="group" aria-labelledby="warnl"><button type="button" data-m="2" aria-pressed="true">2 min</button><button type="button" data-m="3" aria-pressed="false">3 min</button><button type="button" data-m="5" aria-pressed="false">5 min</button></div></div>
+      <div class="eta"><p><b id="eta">4</b> min away</p><p>Heading to <span id="toward"></span><br>Next stop: <span id="next"></span></p></div>
+      <p id="ping" class="ping-card" role="status"></p>
+    </div>
+  </div>
+  <p class="fine under">The stops are the real ones, and the arrival times use the same maths as the app. The bus itself is simulated and runs 14 times faster than real life. Road shapes © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, tidied for this page. <a class="cite" data-s="11" href="#">11</a></p>
+
+  <div class="real">
+    <div class="phones">
+      <figure><div class="phone"><img src="assets/bus-driver.webp" width="482" height="962" loading="lazy" alt="Driver screen with a large switch to go on duty and share location"></div><figcaption><b>Driver</b>Goes on duty, shares location</figcaption></figure>
+      <figure><div class="phone"><img src="assets/bus-student.webp" width="482" height="962" loading="lazy" alt="Student screen with buses on a campus map, showing Bus 01 one minute from Main Building"></div><figcaption><b>Student</b>Sees the bus and its arrival time</figcaption></figure>
+      <figure><div class="phone"><img src="assets/bus-admin.webp" width="482" height="962" loading="lazy" alt="Admin screen with counts of active buses, staff, routes and alerts, and a list of notices"></div><figcaption><b>Admin</b>Runs the fleet and posts notices</figcaption></figure>
+    </div>
+    <div class="tricky">
+      <h3>The bits that were harder than they look</h3>
+      <ul class="ticks">
+        <li><b>The bus turns around.</b> Both routes go out and come back on the same road. A bus right next to you might be leaving, so arrival time has to include the turn.</li>
+        <li><b>Phones drift.</b> GPS rarely lands on the road, so the app moves each bus to the nearest point on its route.</li>
+        <li><b>Drivers lose signal.</b> After 30 seconds without GPS the app ends the shift, so nobody waits for a ghost bus.</li>
+        <li><b>My fixes.</b> Driver shifts that got lost midway, and errors that reported the wrong status code.</li>
+      </ul>
+      <p class="honest"><b>Not there yet:</b> the app asks for new positions every 4 seconds. The backend can already push them live, so connecting the two is the obvious next step.</p>
+      <p class="tags"><span>Java</span><span>Spring Boot</span><span>Android</span><span>React</span><span>TypeScript</span><span>MySQL</span><span>WebSocket</span><span>Firebase</span></p>
+      <p class="fine">Real screens, running on my laptop with sample data. Map © OpenStreetMap contributors. It’s a team project, so the code isn’t on my GitHub.</p>
+    </div>
+  </div>
+</section>
+
+<section id="work" class="wrap sec">
+  <div class="open flip">
+    <div>
+      <h2>Things I’ve built</h2>
+      <p class="big">Mostly AI that has to show its work. These are real screens and real results, and where the code is public there’s a GitHub link so you can look for yourself.</p>
+    </div>
+    <i class="stars" data-stars="page" aria-hidden="true"></i>
+  </div>
+
+  <article class="feature">
+    <div class="ftext">
+      <p class="meta">Hackathon project with three teammates, December 2026</p>
+      <h3>ResearchIQ</h3>
+      <p class="big">Ask a question about ten AI research papers. It answers with the page, figure or table it used, and code checks each quote before you see it.</p>
+      <dl>
+        <div><dt>pages parsed <a class="cite" data-s="10" href="#">10</a></dt><dd>240</dd></div>
+        <div><dt>figures and tables <a class="cite" data-s="10" href="#">10</a></dt><dd>176</dd></div>
+        <div><dt>claims passed the quote check <a class="cite" data-s="1" href="#">1</a></dt><dd>100 of 103</dd></div>
+      </dl>
+      <p class="acts"><a class="btn" href="https://hcl-hackathon-indrajit.vercel.app/">Open the app</a><a class="btn ghost" href="https://github.com/somanath-reddy-alamuru/HCL-Hackathon-indrajit"><svg class="gh" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.200 19.500c.5.1.7-.2.7-.5v-1.700c-2.800.6-3.400-1.300-3.400-1.300-.5-1.200-1.100-1.500-1.100-1.500-.9-.6.1-.6.1-.6 1 .1 1.500 1 1.500 1 .9 1.500 2.300 1.100 2.900.8.1-.6.3-1.100.6-1.300-2.200-.3-4.600-1.100-4.600-5 0-1.100.4-2 1-2.700-.1-.2-.4-1.300.1-2.600 0 0 .8-.3 2.700 1a9.400 9.400 0 0 1 5 0c1.900-1.300 2.700-1 2.700-1 .5 1.300.2 2.400.1 2.600.6.7 1 1.600 1 2.700 0 3.900-2.400 4.700-4.600 5 .4.3.7.9.7 1.900V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>View on GitHub</a></p>
+      <p class="fine">It runs on free hosting, so it wakes up slowly and live answers aren’t always available. The library and scores pages don’t need the AI model.</p>
+    </div>
+    <figure class="shots">
+      <div class="seg" role="group" aria-label="Choose a screenshot"><button type="button" data-shot="0" aria-pressed="true">It can say no</button><button type="button" data-shot="1" aria-pressed="false">It shows its scores</button></div>
+      <div class="frame"><p aria-hidden="true"><i></i><i></i><i></i></p><img id="shot" src="assets/shot-ask.webp" width="1280" height="800" alt="ResearchIQ replying that Self-RAG is not one of the papers in its collection, and listing the ten it has"></div>
+      <figcaption id="shotcap" aria-live="polite">I asked about a paper it doesn’t have. It told me, instead of guessing.</figcaption>
+    </figure>
+  </article>
+
+  <div class="notes">
+    <div><h4>What I did <a class="cite" data-s="3" href="#">3</a></h4><p>I led the team and wrote the part that reads PDFs: two-column pages, scans, figures and tables. I also handled storage and deployment, and merged everyone’s pull requests. My teammates built search, answer checking and the interface.</p></div>
+    <div><h4>What works <a class="cite" data-s="1" href="#">1</a></h4><p>Questions about a single paper or figure. On our test set it found the right paper every time for those.</p></div>
+    <div><h4>What doesn’t yet <a class="cite" data-s="1" href="#">1</a></h4><p>Comparing several papers finds only 43% of the evidence. It also answered two questions it should have refused. And 18 test questions is a small set, so I read these scores as hints.</p></div>
+  </div>
+
+  <div class="how">
+    <div><h3 id="rl">How it handles a question <a class="cite" data-s="2" href="#">2</a></h3><div id="routes" role="group" aria-labelledby="rl"></div></div>
+    <div class="run" aria-live="polite"><p class="rhead"><b id="rname"></b><span id="measured"></span></p><ol id="steps"></ol></div>
+  </div>
+
+  <div id="projects" class="grid"></div>
+
+  <div class="more"><h3>More on my GitHub</h3><ul id="more"></ul></div>
+</section>
+
+<section id="about" class="wrap sec">
+  <div class="top"><h2>The basics</h2></div>
+  <div class="about">
+    <div>
+      <h3>Education and results <a class="cite" data-s="8" href="#">8</a></h3>
+      <dl class="rows">
+        <div><dt>B.Tech, Computer Science and Engineering<small>NIT Calicut, 2023 to 2027</small></dt><dd>8.06 CGPA</dd></div>
+        <div><dt>JEE Advanced 2023<small>JEE Main rank 6161, 99.47 percentile</small></dt><dd>Rank 9650</dd></div>
+        <div><dt>Lam Research Challenge 2026<small>Industrial hardware and software contest</small></dt><dd>Second runner-up</dd></div>
+        <div><dt>Class XII<small>Narayana Junior College, 2023</small></dt><dd>98.3%</dd></div>
+        <div><dt>Class X<small>Sri Sai Vijetha High School, 2021</small></dt><dd>96.67%</dd></div>
+      </dl>
+    </div>
+    <div><h3>What I work with</h3><div id="skills"></div></div>
+  </div>
+</section>
+
+<section id="contact" class="wrap"><div class="end">
+  <i class="stars" data-stars="hi" aria-hidden="true"></i>
+  <h2>Say hi</h2>
+  <p class="big">I’m looking for a first role where I can learn from people who ship AI to real users. If something here looks useful, or wrong, I’d like to hear about it.</p>
+  <p class="acts"><a class="btn" href="mailto:alamurusomanathreddy@gmail.com">Email me</a><button class="btn ghost" id="copy" type="button">Copy address</button><a class="btn ghost" href="assets/Alamuru_Somanath_Reddy_Resume.pdf" download>Download résumé</a></p>
+</div></section>
+</main>
+<footer class="wrap"><p>Alamuru Somanath Reddy</p><p><a href="https://github.com/somanath-reddy-alamuru">GitHub</a><a href="https://github.com/somanath-reddy-alamuru/somanath-reddy-alamuru.github.io">This site’s code</a><a href="https://www.linkedin.com/in/alamuru-somanath-reddy-3585b0285/">LinkedIn</a></p></footer>
+
+<div id="road" aria-hidden="true"><i class="way"></i><span class="van"><svg viewBox="0 0 46 26"><path class="lamp" d="M42 14l40-9v20z"/><rect x="1" y="2" width="42" height="18" rx="5"/><path class="win" d="M6 6h8v6H6zM17 6h8v6h-8zM28 6h11v6H28z"/><circle cx="12" cy="21" r="4"/><circle cx="33" cy="21" r="4"/></svg></span></div>
+
+<dialog id="src" aria-labelledby="stitle"><h2 id="stitle"></h2><p id="stext"></p><p class="acts"><a class="btn" id="slink" href="#">Open source</a><button class="btn ghost" id="sclose" type="button">Close</button></p></dialog>
+<script src="script.js"></script>
+<script src="bus.js"></script>
+</body>
+</html>
